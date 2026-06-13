@@ -1,5 +1,5 @@
 const BASE_URL =
-"http://localhost:5203/api/Car";
+"https://cars24-api-ba7k.onrender.com/api/Car";
 
 type CarDetails = {
   title: string;

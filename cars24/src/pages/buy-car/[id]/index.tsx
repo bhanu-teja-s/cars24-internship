@@ -43,7 +43,7 @@ const index = () => {
   setcarDetails(data);
 
   const response = await fetch(
-    "http://localhost:5203/api/maintenance/estimate",
+    "https://cars24-api-ba7k.onrender.com/api/maintenance/estimate",
     {
       method: "POST",
       headers: {
@@ -64,7 +64,7 @@ const index = () => {
   setMaintenance(maintenanceData);
 
   const pricingResponse = await fetch(
-  "http://localhost:5203/api/pricing/recommend",
+  "https://cars24-api-ba7k.onrender.com/api/pricing/recommend",
   {
     method: "POST",
     headers: {

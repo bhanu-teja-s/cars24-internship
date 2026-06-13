@@ -9,15 +9,15 @@ const ReferralPage = () => {
 
   const loadData = async () => {
     const referralRes = await fetch(
-      `http://localhost:5203/api/referral/${userId}`
+      `http://cars24-api-ba7k.onrender.com/api/referral/${userId}`
     );
 
     const walletRes = await fetch(
-      `http://localhost:5203/api/referral/wallet/${userId}`
+      `http://cars24-api-ba7k.onrender.com/api/referral/wallet/${userId}`
     );
 
     const transactionRes = await fetch(
-      `http://localhost:5203/api/referral/transactions/${userId}`
+      `http://cars24-api-ba7k.onrender.com/api/referral/transactions/${userId}`
     );
 
     setReferral(await referralRes.json());
@@ -31,7 +31,7 @@ const ReferralPage = () => {
 
   const simulateReward = async () => {
     await fetch(
-      `http://localhost:5203/api/referral/reward/${userId}`,
+      `http://cars24-api-ba7k.onrender.com/api/referral/reward/${userId}`,
       {
         method: "POST",
       }
@@ -42,7 +42,7 @@ const ReferralPage = () => {
 
   const redeemPoints = async () => {
     await fetch(
-      `http://localhost:5203/api/referral/redeem/${userId}/50`,
+      `http://cars24-api-ba7k.onrender.com/api/referral/redeem/${userId}/50`,
       {
         method: "POST",
       }
